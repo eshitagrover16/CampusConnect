@@ -49,42 +49,6 @@ CampusConnect/
 └── README.md
 ```
 
-## ⚙️ Installation & Execution
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/eshitagrover16/CampusConnect.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd CampusConnect
-```
-
-### 3. Compile the project
-
-Make sure you have a C++ compiler such as GCC installed.
-
-```bash
-g++ -std=c++17 main.cpp module1.cpp module2.cpp module3.cpp module4.cpp module5.cpp module6.cpp module7.cpp module8.cpp -o CampusConnect
-```
-
-### 4. Run the application
-
-**Windows (Git Bash):**
-
-```bash
-./CampusConnect.exe
-```
-
-**Linux / macOS:**
-
-```bash
-./CampusConnect
-```
-
 ## 🎯 Learning Objectives
 
 This project demonstrates the practical application of:
