@@ -1,4 +1,3 @@
-
 #ifndef UI_H
 #define UI_H
 
@@ -9,7 +8,7 @@
 
 namespace UI {
 
-    // Console colors
+    // Console colors (ANSI escape codes)
     const std::string RESET  = "\033[0m";
     const std::string BLUE   = "\033[94m";
     const std::string CYAN   = "\033[96m";
@@ -23,18 +22,21 @@ namespace UI {
         std::cout << "\033[2J\033[H";
     }
 
+    // Cyan border line
     inline void line() {
         std::cout << CYAN
                   << "====================================================\n"
                   << RESET;
     }
 
+    // Shared header for all modules
     inline void header(const std::string& title) {
-        std::cout << "\n" << BLUE << BOLD;
+        std::cout << "\n";
         line();
-        std::cout << "   " << title << "\n";
+        std::cout << CYAN << BOLD
+                  << "   " << title << "\n"
+                  << RESET;
         line();
-        std::cout << RESET;
     }
 
     inline void success(const std::string& message) {
@@ -52,6 +54,7 @@ namespace UI {
                   << "  Press any key to continue..."
                   << RESET;
         _getch();
+        std::cout << "\n";
     }
 
 }
